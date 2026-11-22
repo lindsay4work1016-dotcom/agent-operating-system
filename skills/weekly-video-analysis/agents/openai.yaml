@@ -1,0 +1,4 @@
+interface:
+  display_name: "每周视频分析"
+  short_description: "逐条提炼每周短视频最独特、可复制且不重复的内容优点与方法"
+  default_prompt: "请用 $weekly-video-analysis 分析这批视频链接，每条一句且彼此不重复。"

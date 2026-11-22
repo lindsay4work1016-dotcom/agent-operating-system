@@ -23,6 +23,7 @@
 | `00_Global/02_Secrets_Management.md` | 本机密钥统一管理位置、查找顺序、补充新密钥的规则 |
 | `10_Workflows/01_Meeting_Vocab_Note_Principles.md` | 从会议、SRT 和课程 transcript 提炼知识与英文表达时使用的工作流原则 |
 | `10_Workflows/02_Obsidian_Knowledge_Base_Maintenance.md` | 把材料写入 Obsidian、维护导航并清理已合并源文件时使用的通用工作流 |
+| `skills/weekly-video-analysis/SKILL.md` | 批量分析每周短视频，每条一句提炼最独特、可复制的优点 |
 
 ## 目录结构
 
@@ -35,6 +36,11 @@ agent-operating-system/
   10_Workflows/
     01_Meeting_Vocab_Note_Principles.md
     02_Obsidian_Knowledge_Base_Maintenance.md
+  skills/
+    weekly-video-analysis/
+      SKILL.md
+      agents/
+        openai.yaml
 ```
 
 ## 原则调用顺序
@@ -47,6 +53,7 @@ agent-operating-system/
 - 涉及密钥、token、`.env`、API 授权：读取 `00_Global/02_Secrets_Management.md`
 - 涉及会议、SRT、课程 transcript、词组整理：读取 `10_Workflows/01_Meeting_Vocab_Note_Principles.md`
 - 涉及 Obsidian 写入、合并、归档、目录维护或源文件清理：读取 `10_Workflows/02_Obsidian_Knowledge_Base_Maintenance.md`，再读取当前项目自己的入口和维护规则
+- 涉及每周 TikTok 或其他公开短视频批量拆解：使用 `skills/weekly-video-analysis/SKILL.md`
 
 ## 新对话通用开场白
 
@@ -89,6 +96,20 @@ https://github.com/lindsay4work1016-dotcom/agent-operating-system
 - 按会议、SRT、课程 transcript、Obsidian 笔记和英文表达整理原则直接执行。
 - 默认只执行整理任务，不修改本原则库，也不推送 GitHub。
 - 只有当用户明确说“更新原则”“改 GitHub 里的规则”或“推送到 GitHub”时，才修改并推送本库。
+
+如果用户输入：
+
+```text
+/weekly-video-analysis
+```
+
+含义是：
+
+- 使用 `skills/weekly-video-analysis/SKILL.md`。
+- 按用户提供的顺序逐条读取公开视频。
+- 默认每条只写一句最独特的优点，同批结论不得重复套话。
+- 默认不输出逐字稿、时间线或泛化总结。
+- 也可以使用 Codex 原生调用 `$weekly-video-analysis`。
 
 ## 维护原则
 
