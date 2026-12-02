@@ -23,6 +23,7 @@
 | `00_Global/02_Secrets_Management.md` | 本机密钥统一管理位置、查找顺序、补充新密钥的规则 |
 | `10_Workflows/01_Meeting_Vocab_Note_Principles.md` | 从会议、SRT 和课程 transcript 提炼知识与英文表达时使用的工作流原则 |
 | `10_Workflows/02_Obsidian_Knowledge_Base_Maintenance.md` | 把材料写入 Obsidian、维护导航并清理已合并源文件时使用的通用工作流 |
+| `skills/gpt-invoice/SKILL.md` | gpt发票：下载 Google Play 版 ChatGPT Plus 税务发票，默认上一个自然月 |
 
 ## 目录结构
 
