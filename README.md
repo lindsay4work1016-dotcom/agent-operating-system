@@ -73,15 +73,11 @@ https://github.com/lindsay4work1016-dotcom/agent-operating-system
 请先读取 agent-operating-system 的 README，再按会议和词组整理原则处理这份材料。
 ```
 
-## 快捷指令
+## 会议笔记 Skill
 
-如果用户输入：
+在 Codex 桌面端的输入框键入 `@`，选择 `meeting-notes`，并在同一条消息附上会议材料。也可以在提示中使用 `$meeting-notes`。
 
-```text
-/meeting-notes
-```
-
-含义是：
+该 skill 按以下步骤执行：
 
 - 先读取本 `README.md`。
 - 再读取 `10_Workflows/01_Meeting_Vocab_Note_Principles.md`。
